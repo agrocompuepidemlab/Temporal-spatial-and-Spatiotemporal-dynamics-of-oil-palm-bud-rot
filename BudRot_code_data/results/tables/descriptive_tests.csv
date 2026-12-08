@@ -1,0 +1,13 @@
+comparison,variable,group1,group2,odds_ratio,P
+TT vs TH,final incidence,95/602,62/879,2.47,1.219612864638048e-07
+VT vs VH,final incidence,61/629,3/899,32.08,5.0320883355581034e-21
+TT vs VT,final incidence,95/602,61/629,1.74,0.0014816780189948113
+TH vs VH,final incidence,62/879,3/899,22.67,2.6871085798464816e-16
+TT vs TH,severe cases (peak class >= 4) among diseased,61/95,14/62,6.15,3.06916584179477e-07
+TT vs VT,severe cases (peak class >= 4) among diseased,61/95,13/61,6.62,2.1852233973293545e-07
+TT vs TH,per-palm AUDPS of diseased palms (median),100.0,83.3,,0.33651256903871785
+TT vs VT,per-palm AUDPS of diseased palms (median),100.0,66.7,,0.23758598637593997
+TT,relapse (% of diseased),13/95,13.7,,
+TH,relapse (% of diseased),3/62,4.8,,
+VT,relapse (% of diseased),4/61,6.6,,
+VH,relapse (% of diseased),0/3,0.0,,
